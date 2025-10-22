@@ -1,0 +1,14 @@
+# python-generated
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# venv
+.venv
+
+# editors
+.vscode/
+.idea/

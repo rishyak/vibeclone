@@ -1,0 +1,27 @@
+[build-system]
+requires = ["uv_build>=0.9.5,<0.10.0"]
+build-backend = "uv_build"
+
+[project]
+name = "vibeclone"
+version = "0.1.0"
+description = "Add your description here"
+readme = "ReadMe.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["License"]
+authors = [{ name = "Rishyak", email = "hello@rishyak.com" }]
+dependencies = []
+
+[project.scripts]
+vibeclone = "vibeclone.cli:main"
+
+[dependency-groups]
+dev = [
+  { include-group = "lint" },
+  { include-group = "test" },
+  { include-group = "typing" },
+]
+lint = ["ruff>=0.14.1"]
+test = ["pytest>=8.4.2"]
+typing = ["ty>=0.0.1a23"]
